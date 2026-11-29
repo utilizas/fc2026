@@ -1,6 +1,6 @@
 # Filosofía y conocimiento  
 ## Monografía técnica 26311M9 v. 6  
-Miguel Moreno Muñoz  
+Miguel Moreno-Muñoz  
 Departamento de Filosofía II — Universidad de Granada  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22496144.svg)](https://doi.org/10.5281/zenodo.22496144)  
 [![Licencia: CC BY-NC-SA 4.0](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-informational)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)
@@ -101,12 +101,12 @@ de `plantillas/head-extra.html`.
 
 ## Citar
 
-> Moreno Muñoz, M. (2026). *Filosofía y conocimiento* (versión 6).
+> Moreno-Muñoz, M. (2026). *Filosofía y conocimiento* (versión 6).
 > Zenodo — CERN Research Repository. https://doi.org/10.5281/zenodo.17284805
 
 ```bibtex
 @misc{moreno_muñoz_2026_filosofia,
-  author       = {Moreno Mu{\~n}oz, Miguel},
+  author       = {Moreno-Mu{\~n}oz, Miguel},
   title        = {{Filosof{\'\i}a y conocimiento} (versi{\'o}n 6)},
   year         = {2026},
   howpublished = {Zenodo -- CERN Research Repository},
