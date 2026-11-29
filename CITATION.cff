@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+title: Filosofía y conocimiento
+message: >-
+  Si utiliza o cita esta obra, hágalo según los datos de
+  preferred-citation, con su DOI. No cite directamente las
+  direcciones de despliegue.
+type: software
+authors:
+  - given-names: Miguel
+    family-names: Moreno Muñoz
+    email: utilizas@gmail.com
+    affiliation: Departamento de Filosofía II, Universidad de Granada
+    orcid: 'https://orcid.org/0000-0002-0746-9587'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.10246923
+    description: DOI concepto (todas las versiones)
+  - type: doi
+    value: 10.5281/zenodo.22496144
+    description: DOI de la versión 6
+repository-code: 'https://github.com/utilizas/fc2026'
+url: 'https://fcon2026.netlify.app/'
+abstract: >-
+  Monografía técnica de epistemología aplicada con análisis
+  de casos. Seis capítulos —génesis del conocimiento,
+  instrumentalización del debate público, consenso y
+  escepticismo climático, intereses e integridad de la
+  investigación, comunicación y acceso, sociedad del
+  conocimiento— con estudios de caso documentados, glosario
+  activo e índices navegables. Cubre los temas 1 a 6 de la
+  guía docente de la asignatura Filosofía y conocimiento
+  (26311M9), 4.º curso del Grado en Filosofía, Universidad
+  de Granada.
+keywords:
+  - epistemología aplicada
+  - filosofía de la ciencia
+  - consenso científico
+  - escepticismo climático
+  - integridad de la investigación
+  - comunicación científica
+  - sociedad del conocimiento
+  - estudios de caso
+license: CC-BY-NC-SA-4.0
+version: '6.0'
+date-released: '2026-09-06'
+preferred-citation:
+  type: book
+  title: 'Filosofía y conocimiento. Monografía técnica 26311M9'
+  authors:
+    - given-names: Miguel
+      family-names: Moreno Muñoz
+      affiliation: Universidad de Granada
+      orcid: 'https://orcid.org/0000-0002-0746-9587'
+  version: '6'
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.10246923
+  url: 'https://fcon2026.netlify.app/'
+  year: 2026
+  month: 9
+  languages:
+    - es
