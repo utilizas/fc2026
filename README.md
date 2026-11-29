@@ -119,5 +119,5 @@ de `plantillas/head-extra.html`.
 
 ## Licencia
 
-Texto e imágenes bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+Texto e imágenes bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).  
 © 2026 Miguel Moreno Muñoz.
